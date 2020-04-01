@@ -1,6 +1,6 @@
 # Project Plan - The draft genome of tropical fruit durian (Durio zibethinus)
 ## Aim of the project
-To perform a draft genome and transcriptome assembly of the fruit durian and to study different processes and pathways, so called a structual annotation, in the fruit.
+To perform a draft genome and transcriptome assembly of the fruit durian and to study different processes and pathways, so called a structual annotation, in the fruit. Extra analysis on closely related fruits will be preformed if there is extra time during the project. This will be done to studie the gene expression in durian fruit compared to these fruits. 
 
 ## Analyse methods
 Shown in the diagram below, an overview of the projects all methods and all their connections are presented. The diagram also shows in what order the different parts in the prroject is done. 
