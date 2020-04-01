@@ -3,7 +3,11 @@
 To perform a draft genome and transcriptome assembly of the fruit durian and to study different processes and pathways, so called a structual annotation, in the fruit.
 
 ## Analyse methods
-Shown in the diagram below, an overview of the projects all methods and all their connections are presented. The diagram also shows in what order the different parts in the prroject is done.  
+Shown in the diagram below, an overview of the projects all methods and all their connections are presented. The diagram also shows in what order the different parts in the prroject is done. 
+  
+
+![](https://github.com/elpa95/GenomeAnalysis/blob/master/ProjectPlan_diagram%20(1).png)     
+ 
 The main problem of the project is the diffrent methods time of performance. Canu takes 17h, which is why this is one analyse that is needed to start early so that I have time with the other methods. 
 
 
